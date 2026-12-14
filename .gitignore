@@ -35,3 +35,6 @@ Thumbs.db
 
 # Results (optional - comment out if you want to commit results)
 # *_results.json
+
+# Dataset images (ODIR) are not redistributed
+images/
